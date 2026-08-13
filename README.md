@@ -1,7 +1,7 @@
 
 <img width="1536" height="1024" alt="ChatGPT Image May 2, 2026, 02_00_55 PM" src="https://github.com/user-attachments/assets/dd37df2f-b705-40e0-8b65-aa6380d0e987" />
 
-# 🍽️ OmniDine — AI-Ready Restaurant Management System
+# 🍽️ Dark Pub — AI-Ready Restaurant Management System
 
 <div align="center">
 
@@ -13,9 +13,9 @@
 
 **Run smarter restaurants. Faster orders. Better decisions.**
 
-OmniDine is a modern, responsive **Restaurant Management System (RMS)** built as a single-page application using React and Tailwind CSS. It combines POS, Kitchen Display, Inventory, Reservations, and Analytics into one seamless workflow.
+Dark Pub **Restaurant Management System (RMS)** built as a single-page application using React and Tailwind CSS. It combines POS, Kitchen Display, Inventory, Reservations, and Analytics into one seamless workflow.
 
-[🔗 View Repository](https://github.com/ibtesaamaslam/OmniDine) · [🐛 Report Bug](https://github.com/ibtesaamaslam/OmniDine/issues) · [✨ Request Feature](https://github.com/ibtesaamaslam/OmniDine/issues)
+[🔗 View Repository](https://github.com/ibtesaamaslam/Dark Pub) · [🐛 Report Bug](https://github.com/ibtesaamaslam/Dark Pub/issues) · [✨ Request Feature](https://github.com/ibtesaamaslam/Dark Pub/issues)
 
 </div>
 
@@ -38,7 +38,7 @@ OmniDine is a modern, responsive **Restaurant Management System (RMS)** built as
 
 ## 📌 Overview
 
-**OmniDine** is a complete front-end restaurant management solution designed to simulate real-world operations.
+**Dark Pub** is a complete front-end restaurant management solution designed to simulate real-world operations.
 
 It integrates:
 
@@ -153,8 +153,8 @@ Inventory & Analytics Sync
 
 ```bash
 # Clone the repository
-git clone https://github.com/ibtesaamaslam/OmniDine.git
-cd OmniDine
+https://github.com/trivenico/Dark-Pub.git
+cd Dark Pub
 ```
 
 ---
@@ -214,7 +214,7 @@ Analytics Dashboard Update
 ## 📁 Project Structure
 
 ```
-OmniDine/
+Dark Pub/
 ├── index.html        # Entry point
 ├── index.tsx         # Full app logic (components + state)
 ├── metadata.json     # Config

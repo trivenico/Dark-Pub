@@ -880,7 +880,7 @@ const LoginView = () => {
                     <ChevronLeft className="w-6 h-6" />
                 </button>
             )}
-            <h1 className="text-3xl font-bold text-white mb-2">OmniDine</h1>
+            <h1 className="text-3xl font-bold text-white mb-2">Dark Pub</h1>
             <p className="text-indigo-100">Restaurant Management System</p>
         </div>
         
@@ -1030,7 +1030,7 @@ const Sidebar = () => {
         <div className="p-6 border-b border-slate-800">
           <h2 className="text-2xl font-bold text-white flex items-center gap-2">
             <span className="bg-indigo-600 w-8 h-8 rounded-lg flex items-center justify-center">O</span>
-            OmniDine
+            Dark Pub
           </h2>
         </div>
         
